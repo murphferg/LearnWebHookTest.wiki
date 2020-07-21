@@ -1,3 +1,3 @@
 Welcome to the LearnWebHookTest wiki!
 
-This is the first page, edited twice
+This is the first page, edited thrice
